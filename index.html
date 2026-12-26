@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ПРЯДЬ — салон красоты</title>
+<meta name="description" content="Концепт промо-сайта салона красоты «ПРЯДЬ»: стрижки, окрашивание, уход.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#hero">прядь</a>
+  <nav><a href="#services">Услуги</a><a href="#color">Цвет</a><a href="#care">Уход</a><a href="#price">Цены</a></nav>
+  <a class="btn btn--s" href="#book">Записаться</a>
+</div></header>
+<main>
+
+<section id="hero" class="hero dark">
+  <div class="wrap">
+    <div class="hero__text">
+      <p class="eyebrow">Салон красоты · демо-концепт</p>
+      <h1 class="split">Цвет, который движется</h1>
+      <p class="lead">Стрижка, окрашивание и уход, после которых волосы живут: блестят, пружинят и держат форму.</p>
+      <div class="row"><a class="btn" href="#book">Выбрать время</a><a class="link" href="#services">Что мы делаем</a></div>
+    </div>
+    <div class="slot hero__slot" data-obj="hero"></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track"></div></div>
+
+<section id="about" class="about light">
+  <div class="wrap">
+    <p class="words">Мы не подгоняем вас под тренд. Сначала смотрим, как растут волосы, как вы их укладываете и сколько времени у вас есть утром. Потом берём ножницы.</p>
+    <dl class="facts">
+      <div><dt data-count="30">30</dt><dd>минут диагностики перед первым окрашиванием</dd></div>
+      <div><dt data-count="7">7</dt><dd>дней на бесплатную коррекцию формы</dd></div>
+      <div><dt data-count="1">1</dt><dd>мастер ведёт вас от мытья до укладки</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="cut" data-cut>
+  <div class="cut__stick">
+    <div class="cut__reveal"><img src="assets/img/cut.webp" alt=""><h2>Одно движение —<br>и другая вы</h2></div>
+    <div class="cut__half cut__half--top"><span>отрезать</span></div>
+    <div class="cut__half cut__half--bot"><span>лишнее</span></div>
+    <div class="cut__slot slot" data-obj="cutter"></div>
+  </div>
+</section>
+
+<section id="services" class="services dark" data-hscroll>
+  <div class="services__stick">
+    <div class="wrap services__head"><h2>Услуги</h2><p>Листайте: пять направлений.</p></div>
+    <div class="services__track">
+      <article class="card"><img src="assets/img/style.webp" alt="Волнистые золотистые пряди"><h3>Укладка и локоны</h3><p>Объём у корней, мягкая волна или гладкость на весь вечер.</p><b>от 1 800 ₽</b></article>
+      <article class="card"><img src="assets/img/cut.webp" alt="Гладкие каштановые пряди"><h3>Стрижка</h3><p>Форма, которая укладывается феном за десять минут.</p><b>от 2 200 ₽</b></article>
+      <article class="card"><img src="assets/img/color.webp" alt="Пряди цвета спелой вишни"><h3>Окрашивание</h3><p>Тон в тон, сложный блонд, балаяж и цветные акценты.</p><b>от 4 500 ₽</b></article>
+      <article class="card"><img src="assets/img/care.webp" alt="Пряди цвета латте"><h3>Восстановление</h3><p>Уходовые ритуалы для сухих и окрашенных волос.</p><b>от 2 500 ₽</b></article>
+      <article class="card"><img src="assets/img/bride.webp" alt="Светлые жемчужные пряди"><h3>Образ для события</h3><p>Репетиция, причёска и макияж в один визит.</p><b>от 6 000 ₽</b></article>
+    </div>
+  </div>
+</section>
+
+<section id="color" class="color dark">
+  <div class="wrap">
+    <div class="color__text">
+      <h2 class="split">Примерьте оттенок</h2>
+      <p>Нажмите на тон — пряди перекрасятся. Потяните их мышью или пальцем, чтобы покрутить.</p>
+      <div class="swatches" role="group" aria-label="Оттенки">
+        <button style="--c:#8c2f47" data-a="#4a0f22" data-b="#d8617a" aria-pressed="true">Вишня</button>
+        <button style="--c:#b06a35" data-a="#4d2210" data-b="#eaa35e" aria-pressed="false">Медь</button>
+        <button style="--c:#d9c4a0" data-a="#8d7251" data-b="#fff0cf" aria-pressed="false">Жемчуг</button>
+        <button style="--c:#5a3a2a" data-a="#1c0e08" data-b="#8a5c41" aria-pressed="false">Шоколад</button>
+        <button style="--c:#4b5a86" data-a="#11162e" data-b="#8496d6" aria-pressed="false">Индиго</button>
+      </div>
+      <p class="note">Экранный цвет примерный. Точный тон мастер подбирает на пряди.</p>
+    </div>
+    <div class="slot color__slot" data-obj="lock"></div>
+  </div>
+</section>
+
+<section id="care" class="care light" data-explode>
+  <div class="care__stick">
+    <div class="wrap">
+      <div class="care__text">
+        <h2>Домашний ритуал</h2>
+        <ol class="care__steps">
+          <li class="on"><h3>Шампунь-основа</h3><p>Мягко очищает и не смывает цвет.</p></li>
+          <li><h3>Маска «Плотность»</h3><p>Раз в неделю, на десять минут, по длине.</p></li>
+          <li><h3>Масло для кончиков</h3><p>Две капли на влажные волосы перед феном.</p></li>
+        </ol>
+      </div>
+      <div class="slot care__slot" data-obj="kit"></div>
+    </div>
+  </div>
+</section>
+
+<section class="ritual light">
+  <div class="wrap">
+    <div class="slot ritual__slot" data-obj="comb"></div>
+    <div>
+      <h2 class="split">Как проходит визит</h2>
+      <ul class="steps">
+        <li><h3>Разговор</h3><p>Обсуждаем привычки, фото-примеры и бюджет. Цену называем до начала.</p></li>
+        <li><h3>Мытьё</h3><p>Подбираем шампунь под кожу головы, делаем массаж.</p></li>
+        <li><h3>Работа</h3><p>Стрижка или цвет. Чай, тишина или беседа — как вам удобнее.</p></li>
+        <li><h3>Укладка</h3><p>Показываем, как повторить дома.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="price" class="price dark">
+  <div class="wrap">
+    <h2 class="split">Цены</h2>
+    <p class="note">Примерные цены для макета.</p>
+    <ul class="list">
+      <li><span>Женская стрижка с укладкой</span><b>2 200 – 3 500 ₽</b></li>
+      <li><span>Мужская стрижка</span><b>1 400 ₽</b></li>
+      <li><span>Окрашивание в один тон</span><b>от 4 500 ₽</b></li>
+      <li><span>Балаяж и сложный блонд</span><b>от 8 000 ₽</b></li>
+      <li><span>Восстанавливающий ритуал</span><b>2 500 ₽</b></li>
+      <li><span>Макияж</span><b>3 000 ₽</b></li>
+    </ul>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div>
+      <h2 class="split">Запишитесь на свою прядь</h2>
+      <p>Это концепт: форма ничего никуда не отправляет.</p>
+      <form>
+        <label>Имя<input name="name" autocomplete="name" required></label>
+        <label>Телефон<input name="tel" type="tel" autocomplete="tel" required></label>
+        <label>Услуга<select name="service"><option>Стрижка</option><option>Окрашивание</option><option>Уход</option><option>Образ для события</option></select></label>
+        <button class="btn" type="submit">Отправить заявку</button>
+        <p class="form__msg" role="status"></p>
+      </form>
+    </div>
+    <div class="slot book__slot" data-obj="scissors"></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span class="logo">прядь</span><span>Адрес салона · Телефон · Часы работы</span></div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
